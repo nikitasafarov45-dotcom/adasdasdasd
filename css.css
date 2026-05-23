@@ -1,0 +1,340 @@
+/* --- ОБЩИЕ НАСТРОЙКИ --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: "Segoe UI", sans-serif;
+    color: #333;
+    line-height: 1.6;
+    background-color: #f9f9f9;
+}
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+h1, h2, h3 {
+    font-weight: 600;
+}
+.section {
+    padding: 60px 0;
+}
+.section-title {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 40px;
+    color: #111;
+}
+.section-subtitle {
+    text-align: center;
+    font-size: 18px;
+    color: #555;
+    max-width: 700px;
+    margin: 0 auto 30px;
+}
+.btn {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #0056b3;
+    color: #fff;
+    padding: 12px 24px;
+    border-radius: 6px;
+    font-size: 16px;
+    transition: background-color 0.2s;
+}
+.btn:hover {
+    background-color: #003d82;
+}
+.text-center {
+    text-align: center;
+}
+.section-cta {
+    text-align: center;
+    max-width: 600px;
+    margin: 40px auto 0;
+    font-size: 15px;
+    color: #666;
+}
+
+/* --- ШАПКА --- */
+.header {
+    background-color: #fff;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    padding: 12px 0;
+}
+.header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo {
+    font-size: 20px;
+    font-weight: 600;
+    color: #0056b3;
+}
+.header-contacts {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    font-size: 15px;
+}
+.header-contacts a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+/* --- 1 ЭКРАН --- */
+.first-screen {
+    padding: 80px 0 60px;
+    background-color: #eff6ff;
+    text-align: center;
+}
+.first-screen h1 {
+    font-size: 34px;
+    margin-bottom: 20px;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.first-screen p {
+    font-size: 18px;
+    max-width: 700px;
+    margin: 20px auto;
+}
+.services-list {
+    max-width: 600px;
+    margin: 30px auto 0;
+    text-align: left;
+}
+.services-list li {
+    margin-bottom: 12px;
+    list-style-type: none;
+    position: relative;
+    padding-left: 24px;
+}
+.services-list li::before {
+    content: "•";
+    position: absolute;
+    left: 0;
+    font-size: 20px;
+    color: #0056b3;
+}
+.btn-wrapper {
+    margin-top: 30px;
+}
+
+/* --- 2 ЭКРАН --- */
+.second-screen {
+    background-color: #ffffff;
+}
+.second-screen .section-title {
+    font-size: 26px;
+}
+.second-text {
+    max-width: 750px;
+    font-size: 17px;
+    margin: 20px auto;
+}
+.second-text ul {
+    margin-top: 20px;
+    text-align: left;
+}
+.second-text li {
+    margin-bottom: 10px;
+}
+
+/* --- 3 ЭКРАН --- */
+.third-screen {
+    background-color: #f3f9ff;
+}
+.third-screen .section-title {
+    font-size: 26px;
+}
+.third-text {
+    max-width: 750px;
+    font-size: 17px;
+    margin: 20px auto;
+}
+.third-text ul {
+    margin-top: 15px;
+}
+.third-text li {
+    margin-bottom: 10px;
+}
+
+/* --- ФОРМА ОБРАТНОЙ СВЯЗИ --- */
+.contact-form {
+    background-color: #ffffff;
+    padding: 60px 0;
+}
+.form-container {
+    max-width: 550px;
+    margin: 0 auto;
+    padding: 30px;
+    background-color: #f8f9fa;
+    border-radius: 10px;
+}
+.form-title {
+    font-size: 22px;
+    margin-bottom: 30px;
+    text-align: left;
+}
+.form-group {
+    margin-bottom: 20px;
+}
+.form-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 15px;
+}
+.form-group input {
+    width: 100%;
+    padding: 10px 14px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+.form-group input:focus {
+    outline: none;
+    border-color: #0056b3;
+}
+.form-btn-wrapper {
+    margin-top: 20px;
+    text-align: center;
+}
+
+/* --- 4 ЭКРАН --- */
+.skills {
+    padding: 60px 0;
+    background-color: #f9f9f9;
+}
+.skills-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+.skill-card {
+    flex: 1 1 300px;
+    max-width: 350px;
+    background-color: #ffffff;
+    padding: 24px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+.skill-card h3 {
+    font-size: 19px;
+    margin-bottom: 12px;
+    color: #0056b3;
+}
+.skill-card p {
+    font-size: 15px;
+}
+.skill-card ul {
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+
+/* --- 5 ЭКРАН --- */
+.why-us {
+    padding: 60px 0;
+    background-color: #ffffff;
+}
+.why-us-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+}
+.why-us-item {
+    flex: 1 1 300px;
+    max-width: 400px;
+    padding: 20px 24px;
+}
+.why-us-item h3 {
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+.why-us-item p {
+    font-size: 15px;
+}
+.target-audience ul {
+    margin-top: 15px;
+}
+.target-audience li {
+    margin-bottom: 10px;
+    font-size: 16px;
+    list-style-type: none;
+}
+.target-audience li::before {
+    content: "•";
+    color: #0056b3;
+    margin-right: 8px;
+}
+
+/* --- 6 ЭКРАН --- */
+.projects {
+    padding: 60px 0;
+    background-color: #eff6ff;
+}
+.project-card {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+.project-card h3 {
+    font-size: 20px;
+    margin-bottom: 16px;
+}
+.project-text {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+.project-result {
+    margin-top: 20px;
+    font-size: 16px;
+    color: #333;
+}
+
+/* --- АДАПТИВ --- */
+@media (max-width: 768px) {
+    .header .container {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+    .first-screen h1 {
+        font-size: 28px;
+    }
+    .section-title {
+        font-size: 24px;
+    }
+    .section-subtitle {
+        font-size: 16px;
+    }
+    .contact-form .form-container {
+        padding: 20px;
+    }
+    .skills-grid, .why-us-grid {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .first-screen, .section {
+        padding: 40px 0;
+    }
+    .section-title {
+        font-size: 22px;
+    }
+}
